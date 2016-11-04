@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Welcome to the LPManager wiki!
 
 The Language Pack Manager is a DNN module that allows you to open up editing of language files (resx files) to other users. The goal is to help you coordinate/manage/delegate translation of DNN stuff. In the settings screen you specify which locales are editable and which resources. 
@@ -15,6 +14,3 @@ The module was developed to help 'country/locale leaders' delegate the translati
 * Support for generic languages. A user can do the translation for ‘fr’ and those translations will download into the fr-FR pack
 * Allow the translation of non-installed items. The manager will upload a new version of module X into the module and the module will extract the resources
 * Use automatic translation to improve productivy
-=======
-Welcome to the LPManager wiki!
->>>>>>> 45db5208fb8096220c588fe222c03f0618be03c6
